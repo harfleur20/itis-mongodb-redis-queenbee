@@ -328,3 +328,8 @@ Cet environnement est destiné à un usage pédagogique local. Il n'est pas conf
 
 *Formation MongoDB & Redis – Cas pratique QueenBee*  
 *ITIS Évry – Mastère 1 Développement*
+
+## Vérification J1-01
+Preuve d'importation et de validation des données de départ (`scripts/verify_data.js`) :
+
+![Verification J1](Docs/Jour1/verification_j1.JPG)
